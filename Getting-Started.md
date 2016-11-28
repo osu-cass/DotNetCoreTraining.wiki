@@ -1,0 +1,1 @@
+Clone the project and open it in Visual Studio 2015.
