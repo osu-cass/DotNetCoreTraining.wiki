@@ -14,5 +14,6 @@ The following ER diagram describes the object relationships for this project:
 ### Generating a Database
 Open a command prompt in the `Dal` directory of the project and run the following commands:
 `dotnet ef --startup-project ../Web migrations add migration_v1`
+
 `dotnet ef --startup-project ../Web database update`
 
