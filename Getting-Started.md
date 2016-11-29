@@ -17,3 +17,5 @@ Open a command prompt in the `Dal` directory of the project and run the followin
 
 `dotnet ef --startup-project ../Web database update`
 
+### Project Requirements
+- a CRUD page for each entity (Room, Department, Person, Role)
