@@ -8,7 +8,7 @@ Once you have Docker installed, we will be running the following command:
 
 `docker run -i -t microsoft/dotnet`
 
-First, explore what the `-i` and `-t` arguments do. Then, run the command. 
+First, explore what the `-i` and `-t` arguments do with the command `docker run --help`. Then, run the command. 
 
 This command downloads and runs a Linux image from Microsoft that is preconfigured with the dotnet environment. Once it is running, you will notice that you are in a Linux environment, and can use it as you would Linux.
 
