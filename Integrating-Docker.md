@@ -28,6 +28,6 @@ To close the container, type `exit` and hit enter.
 
 ## Deploying your application to Docker
 Navigate to the "Web" directory of your project.
-- Create a file called `Dockerfile`
+- Create a file named `Dockerfile`
 
 Will add more steps later...
