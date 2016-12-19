@@ -1,1 +1,2 @@
 [Entity Framework Core Tutorial](https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db)
+* See [here](https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db#create-a-controller) for information beyond the ["Getting Started"](https://github.com/osu-cass/DotNetCoreTraining/wiki/Getting-Started) page.
