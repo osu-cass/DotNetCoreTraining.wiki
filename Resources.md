@@ -1,0 +1,1 @@
+[Entity Framework Core Tutorial](https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db)
