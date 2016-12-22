@@ -13,6 +13,8 @@ The following ER diagram describes the object relationships for this project:
 
 When you get to the `Person` and `Role` relationsip, notice that it is a many-to-many relationship. This means that a Person can have many Roles, and a Role can have many People, which requires an additional model in order to maintain the relationship between the two models. See [the docs](https://docs.microsoft.com/en-us/ef/core/modeling/relationships#many-to-many) to learn how to do this. You will have to modify the `BusinessProContext.cs` class in the Dal layer of the project. 
 
+- Also note that when querying an entity from the database with related entities, such as a room with its departments, the departments are not automatically loaded with the `Find()` call. see [here](https://docs.microsoft.com/en-us/ef/core/querying/related-data#explicit-loading) for a tutorial on how to load the related entities.
+
 ### Generating a Database
 Open a command prompt in the `Dal` directory of the project and run the following commands:
 `dotnet ef --startup-project ../Web migrations add migration_v1`
